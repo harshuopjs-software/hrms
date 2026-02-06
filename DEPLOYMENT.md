@@ -39,7 +39,7 @@ git push origin main
     *   **Root Directory**: Click "Edit" and select `frontend`.
     *   **Environment Variables**:
         *   Key: `VITE_API_URL`
-        *   Value: Your Render Backend URL (e.g., `https://hrms-backend.onrender.com`). **Do not add a trailing slash.**
+        *   Value: `https://hrms-backend-8tkx.onrender.com` (Your actual Backend URL)
 5.  Click **"Deploy"**.
 
 ## 4. Final Steps
