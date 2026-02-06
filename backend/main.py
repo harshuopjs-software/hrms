@@ -24,6 +24,10 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+@app.get("/")
+def read_root():
+    return {"message": "HRMS Backend is running successfully"}
+
 def get_db():
     db = SessionLocal()
     try:
