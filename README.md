@@ -1,5 +1,5 @@
 # HRMS Lite
-
+# This complete package of HRMS is built on Arch Linux to run on windows please check or contact
 HRMS Lite is a lightweight, full-stack Human Resource Management System designed to streamline employee management and attendance tracking. It features a responsive React frontend and a robust FastAPI backend.
 
 ## Features
